@@ -1,6 +1,6 @@
 # UsageLeaf
 
-**AI usage limits and CI minutes on your Windows desktop**
+**AI usage limits and CI minutes on your Windows and Linux desktop**
 By [Garda Studio](https://garda-studio.com)
 
 [Download the latest release](https://github.com/Garda-Studio/usageleaf-releases/releases/latest) · [Microsoft Store](https://apps.microsoft.com/detail/9NC76NNNB2G0) · [Product page](https://garda-studio.com/products/usageleaf) · [Video](https://www.youtube.com/watch?v=2sMh_wNO14U) · [Support](https://garda-studio.com/usageleaf/support) · [Privacy](https://garda-studio.com/usageleaf/privacy)
@@ -11,7 +11,7 @@ By [Garda Studio](https://garda-studio.com)
 
 ## About
 
-UsageLeaf is a local Windows 11 app that shows how much of your AI subscriptions, credits and CI minutes you have used, and when the limits reset. Readings stay on your device; the app sends no telemetry to Garda Studio.
+UsageLeaf is a local desktop app for Windows 11 and Linux that shows how much of your AI subscriptions, credits and CI minutes you have used, and when the limits reset. Readings stay on your device; the app sends no telemetry to Garda Studio.
 
 ## Highlights
 
@@ -32,6 +32,7 @@ UsageLeaf is a local Windows 11 app that shows how much of your AI subscriptions
 
 - **Microsoft Store (Windows 11):** install from the [Microsoft Store](https://apps.microsoft.com/detail/9NC76NNNB2G0); updates arrive through the Store.
 - **Installer (Windows 11 x64):** download `UsageLeaf_<version>_x64-setup.exe` from the [latest release](https://github.com/Garda-Studio/usageleaf-releases/releases/latest) and check it against `SHA256SUMS.txt`. Installed copies check `latest.json` from the latest release, back up your data and install only updates signed with the UsageLeaf key.
+- **Linux x64:** download `UsageLeaf_<version>_amd64.AppImage` (make it executable with `chmod +x`) or the `.deb` package for Debian and Ubuntu (`sudo apt install ./UsageLeaf_<version>_amd64.deb`) from the [latest release](https://github.com/Garda-Studio/usageleaf-releases/releases/latest). To update, download the new version from the same page.
 
 The Store version keeps its data and connections separately from the installer version.
 
