@@ -2,8 +2,9 @@
 
 ## UsageLeaf 0.12.31
 
-- Added JetBrains AI (Junie) on Windows and Linux. Manual checks use the built-in `/stats` command in Junie CLI 26.12.1 (4289.3). The overview, tray and mini-panel show the reported balance without assuming a total or reset date.
-- Junie token history imports locally from the selected profile. Startup and scheduled refreshes never launch Junie. Changing the profile invalidates saved readings and history bindings.
+- **Already installed the first 0.12.31 build?** Download and run the updated Windows installer, replace the AppImage or reinstall the Debian package manually. The updater only offers higher versions.
+- JetBrains AI (Junie) on Windows and Linux now checks your plan and credit balance at startup and on your refresh schedule. UsageLeaf runs the built-in `/stats` command in Junie CLI 26.12.1 (4289.3) with zero agent steps. Automatic checks pause if the CLI does not confirm zero token usage.
+- The overview, tray and mini-panel show the reported balance. An outdated Junie balance has a refresh button on the overview card. Local token history is an optional import from the selected profile.
 - Linux builds now restart the application after installing an in-place update.
 
 ## UsageLeaf 0.12.30
