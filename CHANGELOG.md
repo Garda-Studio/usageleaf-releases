@@ -1,5 +1,11 @@
 # UsageLeaf releases
 
+## UsageLeaf 0.12.31
+
+- Added JetBrains AI (Junie) on Windows and Linux. Manual checks use the built-in `/stats` command in Junie CLI 26.12.1 (4289.3). The overview, tray and mini-panel show the reported balance without assuming a total or reset date.
+- Junie token history imports locally from the selected profile. Startup and scheduled refreshes never launch Junie. Changing the profile invalidates saved readings and history bindings.
+- Linux builds now restart the application after installing an in-place update.
+
 ## UsageLeaf 0.12.30
 
 - Error messages say, in the interface language, what failed and what to do next, with a hint to send a problem report when the cause is unknown.
