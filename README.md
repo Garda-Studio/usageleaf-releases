@@ -26,6 +26,33 @@ UsageLeaf is a local desktop app for Windows 11 and Linux that shows how much of
 
 *Overview with sample accounts.*
 
+## Supported services
+
+UsageLeaf only reads your usage. It never spends your limits or credits, and the readings stay on your device.
+
+| Service | How it connects | What it shows |
+| --- | --- | --- |
+| OpenAI API | Organization Admin API key (`sk-admin-…`) | Spending against a monthly budget you set |
+| Qwen · Alibaba Coding Plan | Alibaba Cloud AccessKey and region | Request counts for the 5-hour, weekly and monthly windows, next recovery, plan |
+| Codex | Official Codex CLI sign-in (`codex login`) | Rate-limit windows, credits, subscription details and billing when reported, local token history |
+| Claude | Official Claude Code sign-in | Reported usage windows, reset credits and cloud session credits when the account has them, local token history |
+| GitHub Copilot | GitHub CLI sign-in (`gh auth login`) or personal access token | Copilot quota, or personal AI credit use when quota is not reported |
+| Cursor | Sign-in of the installed Cursor app | Subscription, Auto and API shares of the plan, billing period, on-demand spend |
+| Grok | Official Grok Build CLI sign-in or SuperGrok access token | Personal credits and usage periods, on-demand spend, purchased balance |
+| JetBrains AI (Junie) | Installed Junie CLI | Plan and credit balance; token history can be imported |
+| Muse Code | Muse Code sign-in (`muse login`) | Allowance and subscription usage, token history |
+| X Subscription | Grok Build CLI sign-in or login token | Shared usage pool and purchased USD credits |
+| Antigravity | Antigravity CLI (`agy login`) | Weekly and 5-hour limits for each model group, with reset times |
+| Kimi Code | Kimi Code CLI (`kimi login --region global`) or Kimi Code key | Five-hour and weekly limits when Kimi Code reports them |
+| z.ai | GLM Coding Plan key | 5-hour, weekly and monthly MCP pools with reset times and plan |
+| DeepSeek | DeepSeek Platform API key | Account balance for each currency |
+| OpenRouter | API key or Management key | Key limit and use; account credits with a Management key |
+| GitHub Actions | Fine-grained personal access token | Billed minutes, plan, estimated share of included minutes |
+| GitLab | `read_api` token | CI compute usage and quota for an account or group |
+| Cloudflare | Your own scoped API token | Workers, D1 and R2 usage |
+
+How each service connects and stays signed in: [PROVIDERS.md](PROVIDERS.md).
+
 ## Downloads and installation
 
 <a href="https://apps.microsoft.com/detail/9NC76NNNB2G0"><img src="assets/microsoft-store-badge.svg" alt="Download from the Microsoft Store" width="161" height="44"></a>
