@@ -1,5 +1,9 @@
 # UsageLeaf releases
 
+## UsageLeaf 0.12.32
+
+Connect Antigravity CLI to see your limits. For automatic sign-in renewal, use Claude Code 2.1.341 or later. UsageLeaf now also finds Codex installed through npm. Grok Build and Kimi Code can renew expired sign-ins. Before returning to an older UsageLeaf version, remove any Antigravity CLI connection.
+
 ## UsageLeaf 0.12.31
 
 - **Already installed the first 0.12.31 build?** Download and run the updated Windows installer, replace the AppImage or reinstall the Debian package manually. The updater only offers higher versions.
