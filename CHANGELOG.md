@@ -2,7 +2,10 @@
 
 ## UsageLeaf 0.12.34
 
-- Claude accounts now refresh independently when one account is rate limited. Restarting respects recent readings. Cards show when you can retry, preserve sign-in and access errors, and show reset notices only once.
+- Already on 0.12.34? Run the new Windows installer, replace the AppImage or reinstall the Debian package manually. Automatic updates require a higher version.
+- Connect Hugging Face to track monthly inference charges and ZeroGPU quota. Connect OpenCode Go with a workspace key to see subscription limits. Remove these connections before returning to an earlier build.
+- Claude and Codex clear old limits when the service confirms there are none. A confirmed switch to a free plan no longer carries over paid limits. If Claude cannot confirm a plan while a retry is pending, the card explains why current limits are unavailable.
+- A refresh limit on one identified AI account no longer delays unrelated accounts. Shared GitHub limits still apply. Restarting respects recent Claude readings. Cards show when you can retry, preserve sign-in and access errors, and show reset notices only once.
 - Connect Antigravity CLI to see limits. Existing Google connections still work. Remove CLI connections before returning to UsageLeaf 0.12.31 or earlier.
 - Use Claude Code 2.1.341 or later for automatic sign-in renewal without a model request. Grok Build and Kimi Code can also renew expired sign-ins.
 - UsageLeaf finds Codex installed through npm and Grok Build in its default folder. Saving connection settings no longer waits for slow CLI detection. Quota graphs have a cleaner layout.

@@ -47,6 +47,8 @@ UsageLeaf only reads your usage. It never spends your limits or credits, and the
 | z.ai | GLM Coding Plan key | 5-hour, weekly and monthly MCP pools with reset times and plan |
 | DeepSeek | DeepSeek Platform API key | Account balance for each currency |
 | OpenRouter | API key or Management key | Key limit and use; account credits with a Management key |
+| Hugging Face | Personal token with Billing read access | Current month inference charges, included credits and optional ZeroGPU quota |
+| OpenCode Go | API key for a subscribed workspace | Usage percentages and reported reset times |
 | GitHub Actions | Fine-grained personal access token | Billed minutes, plan, estimated share of included minutes |
 | GitLab | `read_api` token | CI compute usage and quota for an account or group |
 | Cloudflare | Your own scoped API token | Workers, D1 and R2 usage |

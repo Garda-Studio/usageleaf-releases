@@ -159,6 +159,22 @@ See the [Claude Code status line documentation](https://code.claude.com/docs/en/
 
 **Sign-in.** Replace the key in the connection's settings if it is revoked.
 
+## Hugging Face
+
+**Connect.** Create a [personal token](https://huggingface.co/settings/tokens) with Billing read access. Select Hugging Face and save the token.
+
+**Shown.** Inference charges after included credits for the current UTC month, gross usage and included credits. The spending limit, profile and ZeroGPU quota appear when available. Charges do not indicate your remaining wallet balance.
+
+**Expired access.** Replace an expired or revoked token. Check Billing read permission if access is denied.
+
+## OpenCode Go
+
+**Connect.** Save the API key of a workspace with an active [OpenCode Go subscription](https://opencode.ai/go).
+
+**Shown.** Go subscription usage percentages and reset times for the reported periods. Zen balances and other providers used through the OpenCode client are separate.
+
+**Expired access.** Replace a revoked key in Connections and check the workspace subscription.
+
 ## GitHub Actions
 
 **Connect.** Enter the personal or organization login. Create a fine-grained personal access token with **Account permissions → Plan: read** (for an organization, the matching billing permission). Paste it and select **Connect and check**. If GitHub asks for a repository when you create the token, any repository works. Repository permissions are needed only for the optional collection of job run times.
