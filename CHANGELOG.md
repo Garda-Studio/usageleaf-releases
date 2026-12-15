@@ -1,5 +1,9 @@
 # UsageLeaf releases
 
+## UsageLeaf 0.12.33
+
+- Restarting UsageLeaf now respects the refresh interval for recent Claude readings from the same verified profile. When a provider pauses checks, cards show the earliest retry time and retain existing sign-in or access errors.
+
 ## UsageLeaf 0.12.32
 
 Connect Antigravity CLI to see your limits. For automatic sign-in renewal, use Claude Code 2.1.341 or later. UsageLeaf now also finds Codex installed through npm. Grok Build and Kimi Code can renew expired sign-ins. Before returning to an older UsageLeaf version, remove any Antigravity CLI connection.
